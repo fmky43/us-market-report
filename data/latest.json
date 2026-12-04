@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-04T10:49:20.734683+00:00",
-  "generated_at_jst": "2026-12-04T19:49:20.734683+09:00",
+  "generated_at_utc": "2026-12-04T11:05:26.758174+00:00",
+  "generated_at_jst": "2026-12-04T20:05:26.758174+09:00",
   "market_date": "2026-12-03",
   "stale_after_jst": "2026-12-05T06:00:00+09:00",
   "stale_after_jst_error": null,
@@ -66,10 +66,10 @@
         "name": "VIX",
         "status": "ok",
         "date": "2026-12-04",
-        "close": 20.46,
+        "close": 20.47,
         "prev_close": 18.46,
-        "change": 2.0,
-        "change_pct": 10.8342,
+        "change": 2.01,
+        "change_pct": 10.8884,
         "volume": null,
         "volume_20d_avg": null,
         "volume_vs_20d_avg_pct": null
@@ -120,10 +120,10 @@
         "name": "ドル指数",
         "status": "ok",
         "date": "2026-12-04",
-        "close": 105.265,
+        "close": 105.27,
         "prev_close": 105.04,
-        "change": 0.225,
-        "change_pct": 0.2142,
+        "change": 0.23,
+        "change_pct": 0.219,
         "volume": null,
         "volume_20d_avg": null,
         "volume_vs_20d_avg_pct": null
@@ -133,10 +133,10 @@
         "name": "ドル円",
         "status": "ok",
         "date": "2026-12-04",
-        "close": 161.095,
+        "close": 161.073,
         "prev_close": 160.578,
-        "change": 0.517,
-        "change_pct": 0.322,
+        "change": 0.495,
+        "change_pct": 0.3083,
         "volume": null,
         "volume_20d_avg": null,
         "volume_vs_20d_avg_pct": null
@@ -146,26 +146,26 @@
         "name": "WTI原油",
         "status": "ok",
         "date": "2026-12-04",
-        "close": 82.6,
+        "close": 82.63,
         "prev_close": 84.36,
-        "change": -1.76,
-        "change_pct": -2.0863,
-        "volume": 45870,
-        "volume_20d_avg": 226612.55,
-        "volume_vs_20d_avg_pct": 20.24
+        "change": -1.73,
+        "change_pct": -2.0507,
+        "volume": 47389,
+        "volume_20d_avg": 226688.5,
+        "volume_vs_20d_avg_pct": 20.9
       },
       {
         "symbol": "GC=F",
         "name": "金",
         "status": "ok",
         "date": "2026-12-04",
-        "close": 3663.8,
+        "close": 3668.1001,
         "prev_close": 3770.8999,
-        "change": -107.0999,
-        "change_pct": -2.8402,
-        "volume": 68637,
-        "volume_20d_avg": 182242.2,
-        "volume_vs_20d_avg_pct": 37.66
+        "change": -102.7998,
+        "change_pct": -2.7261,
+        "volume": 69358,
+        "volume_20d_avg": 182278.25,
+        "volume_vs_20d_avg_pct": 38.05
       }
     ],
     "japan": [
@@ -178,9 +178,9 @@
         "prev_close": 61800.0,
         "change": -1410.0,
         "change_pct": -2.2816,
-        "volume": 4063,
-        "volume_20d_avg": 8384.5,
-        "volume_vs_20d_avg_pct": 48.46
+        "volume": 4072,
+        "volume_20d_avg": 8384.95,
+        "volume_vs_20d_avg_pct": 48.56
       },
       {
         "symbol": "^N225",
