@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-05T03:07:06.900358+00:00",
-  "generated_at_jst": "2026-12-05T12:07:06.900358+09:00",
+  "generated_at_utc": "2026-12-05T03:40:25.773567+00:00",
+  "generated_at_jst": "2026-12-05T12:40:25.773567+09:00",
   "market_date": "2026-12-04",
   "stale_after_jst": "2026-12-08T06:00:00+09:00",
   "stale_after_jst_error": null,
@@ -159,10 +159,10 @@
         "name": "金",
         "status": "ok",
         "date": "2026-12-04",
-        "close": 3783.3,
+        "close": 3820.1001,
         "prev_close": 3770.8999,
-        "change": 12.4001,
-        "change_pct": 0.3288,
+        "change": 49.2002,
+        "change_pct": 1.3047,
         "volume": 191479,
         "volume_20d_avg": 192652.75,
         "volume_vs_20d_avg_pct": 99.39
