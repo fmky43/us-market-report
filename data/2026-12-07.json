@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-08T06:45:26.711550+00:00",
-  "generated_at_jst": "2026-12-08T15:45:26.711550+09:00",
+  "generated_at_utc": "2026-12-08T06:54:56.467422+00:00",
+  "generated_at_jst": "2026-12-08T15:54:56.467422+09:00",
   "market_date": "2026-12-07",
   "stale_after_jst": "2026-12-09T06:00:00+09:00",
   "stale_after_jst_error": null,
@@ -120,10 +120,10 @@
         "name": "ドル指数",
         "status": "ok",
         "date": "2026-12-08",
-        "close": 104.67,
+        "close": 104.676,
         "prev_close": 104.64,
-        "change": 0.03,
-        "change_pct": 0.0287,
+        "change": 0.036,
+        "change_pct": 0.0344,
         "volume": null,
         "volume_20d_avg": null,
         "volume_vs_20d_avg_pct": null
@@ -133,10 +133,10 @@
         "name": "ドル円",
         "status": "ok",
         "date": "2026-12-08",
-        "close": 160.459,
+        "close": 160.472,
         "prev_close": 160.74,
-        "change": -0.281,
-        "change_pct": -0.1748,
+        "change": -0.268,
+        "change_pct": -0.1667,
         "volume": null,
         "volume_20d_avg": null,
         "volume_vs_20d_avg_pct": null
@@ -146,13 +146,13 @@
         "name": "WTI原油",
         "status": "ok",
         "date": "2026-12-08",
-        "close": 81.28,
+        "close": 81.32,
         "prev_close": 81.59,
-        "change": -0.31,
-        "change_pct": -0.3799,
-        "volume": 13801,
-        "volume_20d_avg": 214098.3,
-        "volume_vs_20d_avg_pct": 6.45
+        "change": -0.27,
+        "change_pct": -0.3309,
+        "volume": 13948,
+        "volume_20d_avg": 214105.65,
+        "volume_vs_20d_avg_pct": 6.51
       },
       {
         "symbol": "GC=F",
@@ -163,9 +163,9 @@
         "prev_close": 3784.8,
         "change": 23.8,
         "change_pct": 0.6288,
-        "volume": 23229,
-        "volume_20d_avg": 185416.75,
-        "volume_vs_20d_avg_pct": 12.53
+        "volume": 23792,
+        "volume_20d_avg": 185444.9,
+        "volume_vs_20d_avg_pct": 12.83
       }
     ],
     "japan": [
@@ -174,13 +174,13 @@
         "name": "シカゴ日経平均先物",
         "status": "ok",
         "date": "2026-12-08",
-        "close": 59950.0,
+        "close": 59915.0,
         "prev_close": 59065.0,
-        "change": 885.0,
-        "change_pct": 1.4983,
-        "volume": 1823,
-        "volume_20d_avg": 7705.05,
-        "volume_vs_20d_avg_pct": 23.66
+        "change": 850.0,
+        "change_pct": 1.4391,
+        "volume": 1916,
+        "volume_20d_avg": 7709.7,
+        "volume_vs_20d_avg_pct": 24.85
       },
       {
         "symbol": "^N225",
