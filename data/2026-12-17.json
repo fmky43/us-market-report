@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T23:38:36.990128+00:00",
-  "generated_at_jst": "2026-12-18T08:38:36.990128+09:00",
+  "generated_at_utc": "2026-12-17T23:54:59.166930+00:00",
+  "generated_at_jst": "2026-12-18T08:54:59.166930+09:00",
   "market_date": "2026-12-17",
   "stale_after_jst": "2026-12-19T06:00:00+09:00",
   "stale_after_jst_error": null,
@@ -133,10 +133,10 @@
         "name": "ドル円",
         "status": "ok",
         "date": "2026-12-17",
-        "close": 161.51,
+        "close": 161.5,
         "prev_close": 161.793,
-        "change": -0.283,
-        "change_pct": -0.1749,
+        "change": -0.293,
+        "change_pct": -0.1811,
         "volume": null,
         "volume_20d_avg": null,
         "volume_vs_20d_avg_pct": null
@@ -146,26 +146,26 @@
         "name": "WTI原油",
         "status": "ok",
         "date": "2026-12-17",
-        "close": 80.39,
+        "close": 80.44,
         "prev_close": 78.34,
-        "change": 2.05,
-        "change_pct": 2.6168,
-        "volume": 713,
-        "volume_20d_avg": 211985.5,
-        "volume_vs_20d_avg_pct": 0.34
+        "change": 2.1,
+        "change_pct": 2.6806,
+        "volume": 1033,
+        "volume_20d_avg": 212001.5,
+        "volume_vs_20d_avg_pct": 0.49
       },
       {
         "symbol": "GC=F",
         "name": "金",
         "status": "ok",
         "date": "2026-12-17",
-        "close": 3708.3999,
+        "close": 3712.2,
         "prev_close": 3638.8,
-        "change": 69.5999,
-        "change_pct": 1.9127,
-        "volume": 1853,
-        "volume_20d_avg": 162173.1,
-        "volume_vs_20d_avg_pct": 1.14
+        "change": 73.3999,
+        "change_pct": 2.0171,
+        "volume": 3609,
+        "volume_20d_avg": 162260.9,
+        "volume_vs_20d_avg_pct": 2.22
       }
     ],
     "japan": [
@@ -174,13 +174,13 @@
         "name": "シカゴ日経平均先物",
         "status": "ok",
         "date": "2026-12-17",
-        "close": 60795.0,
+        "close": 60845.0,
         "prev_close": 58945.0,
-        "change": 1850.0,
-        "change_pct": 3.1385,
-        "volume": 40,
-        "volume_20d_avg": 7003.7,
-        "volume_vs_20d_avg_pct": 0.57
+        "change": 1900.0,
+        "change_pct": 3.2233,
+        "volume": 103,
+        "volume_20d_avg": 7006.85,
+        "volume_vs_20d_avg_pct": 1.47
       },
       {
         "symbol": "^N225",
