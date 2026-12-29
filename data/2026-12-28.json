@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T02:58:36.247131+00:00",
-  "generated_at_jst": "2026-12-29T11:58:36.247131+09:00",
+  "generated_at_utc": "2026-12-29T03:15:50.728957+00:00",
+  "generated_at_jst": "2026-12-29T12:15:50.728957+09:00",
   "market_date": "2026-12-28",
   "stale_after_jst": "2026-12-30T06:00:00+09:00",
   "stale_after_jst_error": null,
@@ -120,10 +120,10 @@
         "name": "ドル指数",
         "status": "ok",
         "date": "2026-12-28",
-        "close": 106.396,
+        "close": 106.434,
         "prev_close": 106.274,
-        "change": 0.122,
-        "change_pct": 0.1148,
+        "change": 0.16,
+        "change_pct": 0.1506,
         "volume": null,
         "volume_20d_avg": null,
         "volume_vs_20d_avg_pct": null
@@ -133,10 +133,10 @@
         "name": "ドル円",
         "status": "ok",
         "date": "2026-12-29",
-        "close": 162.686,
+        "close": 162.719,
         "prev_close": 161.907,
-        "change": 0.779,
-        "change_pct": 0.4811,
+        "change": 0.812,
+        "change_pct": 0.5015,
         "volume": null,
         "volume_20d_avg": null,
         "volume_vs_20d_avg_pct": null
@@ -150,22 +150,22 @@
         "prev_close": 80.93,
         "change": -0.17,
         "change_pct": -0.2101,
-        "volume": 7365,
-        "volume_20d_avg": 180995.8,
-        "volume_vs_20d_avg_pct": 4.07
+        "volume": 7817,
+        "volume_20d_avg": 181018.4,
+        "volume_vs_20d_avg_pct": 4.32
       },
       {
         "symbol": "GC=F",
         "name": "金",
         "status": "ok",
         "date": "2026-12-28",
-        "close": 3622.0,
+        "close": 3621.7,
         "prev_close": 3646.7,
-        "change": -24.7,
-        "change_pct": -0.6773,
-        "volume": 9605,
-        "volume_20d_avg": 122858.05,
-        "volume_vs_20d_avg_pct": 7.82
+        "change": -25.0,
+        "change_pct": -0.6856,
+        "volume": 10278,
+        "volume_20d_avg": 122891.7,
+        "volume_vs_20d_avg_pct": 8.36
       }
     ],
     "japan": [
@@ -173,14 +173,14 @@
         "symbol": "NKD=F",
         "name": "シカゴ日経平均先物",
         "status": "ok",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "close": 60790.0,
-        "prev_close": 61040.0,
-        "change": -250.0,
-        "change_pct": -0.4096,
-        "volume": 472,
-        "volume_20d_avg": 4939.25,
-        "volume_vs_20d_avg_pct": 9.56
+        "prev_close": 60840.0,
+        "change": -50.0,
+        "change_pct": -0.0822,
+        "volume": 480,
+        "volume_20d_avg": 4764.4,
+        "volume_vs_20d_avg_pct": 10.07
       },
       {
         "symbol": "^N225",
