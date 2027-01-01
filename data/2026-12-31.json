@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T01:53:32.106859+00:00",
-  "generated_at_jst": "2027-01-01T10:53:32.106859+09:00",
+  "generated_at_utc": "2027-01-01T02:10:26.754908+00:00",
+  "generated_at_jst": "2027-01-01T11:10:26.754908+09:00",
   "market_date": "2026-12-31",
   "stale_after_jst": "2027-01-05T06:00:00+09:00",
   "stale_after_jst_error": null,
@@ -179,7 +179,7 @@
         "change": 5967250.0,
         "change_pct": 9822.6337,
         "volume": 0,
-        "volume_20d_avg": 4496.85,
+        "volume_20d_avg": 4533.8,
         "volume_vs_20d_avg_pct": 0.0
       },
       {
